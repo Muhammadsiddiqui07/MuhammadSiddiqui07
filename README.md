@@ -36,11 +36,6 @@
 ### 📈 GitHub Analytics
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=muhammadsiddiqui07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadsiddiqui07&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadsiddiqui07&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
