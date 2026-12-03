@@ -77,8 +77,8 @@
 | Skill | What I'm doing |
 |-------|----------------|
 | 🐧 **Linux** | Command line, file permissions, process management, shell scripting |
-| 🐳 **Docker** | Containerizing MERN apps, Dockerfiles, docker-compose |
-| 🔄 **GitHub Actions** | CI/CD pipelines for automated build, test and deploy |
+| 🔄 **GitHub Actions** | CI/CD pipeline for automated build, test and deploy |
+| 🐳 **Docker** | Containerized with Dockerfile and docker-compose |
 | ▲ **Vercel** | Deploying and hosting frontend apps |
 
 ---
@@ -94,6 +94,21 @@
       <img src="https://img.shields.io/badge/MERN-00C2FF?style=flat-square" />
     </td>
     <td width="50%" valign="top">
+      <h3>🔍 CodeLens</h3>
+      <p>[ek line me likho CodeLens kya karta ha]. Dockerized, with an automated CI/CD pipeline using GitHub Actions.</p>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+      <img src="https://img.shields.io/badge/CI%2FCD-success?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛵 EV Scooter Management System</h3>
+      <p>Client project: software for an electric scooter business with invoicing, reports and installment plans.</p>
+      <img src="https://img.shields.io/badge/Client%20Project-orange?style=flat-square" />
+      <img src="https://img.shields.io/badge/Invoices%20%26%20Reports-8A2BE2?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
       <h3>🛒 FreshMart</h3>
       <p>Full stack grocery store with authentication, product catalog, cart system and admin dashboard.</p>
       <img src="https://img.shields.io/badge/MERN-00C2FF?style=flat-square" />
@@ -102,20 +117,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏠 Real Estate AI Ecosystem</h3>
-      <p>AI-integrated real estate analytics platform for smarter decision-making.</p>
-      <img src="https://img.shields.io/badge/AI-8A2BE2?style=flat-square" />
-      <img src="https://img.shields.io/badge/Analytics-orange?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
       <h3>📡 Live Attendance System</h3>
       <p>High-performance console app using TCP socket programming for real-time tracking.</p>
       <img src="https://img.shields.io/badge/TCP%20Sockets-blue?style=flat-square" />
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🚦 Traffic Light Controller Simulation</h3>
+    <td width="50%" valign="top">
+      <h3>🚦 Traffic Light Controller</h3>
       <p>State machine controller frontend logic built with custom React hooks.</p>
       <img src="https://img.shields.io/badge/React%20Hooks-61DAFB?style=flat-square&logo=react&logoColor=black" />
     </td>
